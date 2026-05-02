@@ -46,7 +46,7 @@ if processed['status'] == 'success':
 ### 运行示例
 
 ```bash
-python example.py
+python src/example.py
 ```
 
 ## 修改评测标准

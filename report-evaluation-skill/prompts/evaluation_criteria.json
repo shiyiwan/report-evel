@@ -1,0 +1,251 @@
+{
+  "version": "1.0",
+  "dimensions": [
+    {
+      "id": "structural_integrity",
+      "name": "结构完整性",
+      "max_score": 20,
+      "items": [
+        {
+          "id": "title_abstract",
+          "name": "标题与摘要",
+          "max_score": 4,
+          "criteria": [
+            {"score": 4, "description": "标题格式规范（机构+类型+主题），摘要准确概括核心观点、主要论据和结论"},
+            {"score": 2, "description": "标题基本准确，摘要内容较完整但不够精炼"},
+            {"score": 0, "description": "标题模糊，摘要缺失或内容不完整"}
+          ]
+        },
+        {
+          "id": "analyst_info",
+          "name": "分析师信息",
+          "max_score": 3,
+          "criteria": [
+            {"score": 3, "description": "包含分析师姓名、执业编号、联系方式等信息，完整规范"},
+            {"score": 1, "description": "有分析师信息，但不完整"},
+            {"score": 0, "description": "缺少分析师信息"}
+          ]
+        },
+        {
+          "id": "table_of_contents",
+          "name": "目录结构",
+          "max_score": 3,
+          "criteria": [
+            {"score": 3, "description": "目录层次清晰，逻辑合理，与正文完全对应，包含图表目录"},
+            {"score": 1, "description": "目录结构较完整，逻辑基本合理"},
+            {"score": 0, "description": "目录缺失或结构混乱"}
+          ]
+        },
+        {
+          "id": "core_content",
+          "name": "核心内容",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "内容完整覆盖研究主题，章节划分合理，衔接自然，包含完整分析框架和结论建议"},
+            {"score": 3, "description": "核心内容较完整，章节划分基本合理"},
+            {"score": 0, "description": "核心内容缺失或严重不完整"}
+          ]
+        },
+        {
+          "id": "risk_warning",
+          "name": "风险提示",
+          "max_score": 4,
+          "criteria": [
+            {"score": 4, "description": "风险提示全面、具体、有针对性，包含市场风险、政策风险、经营风险等"},
+            {"score": 2, "description": "有风险提示，但不够全面或具体"},
+            {"score": 0, "description": "无风险提示或过于简略"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content_quality",
+      "name": "内容质量",
+      "max_score": 35,
+      "items": [
+        {
+          "id": "investment_theme",
+          "name": "投资主题提炼",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "报告亮点、投资主题清晰明确，能快速传达核心价值和创新点"},
+            {"score": 4, "description": "投资主题提炼较好，核心价值明确"},
+            {"score": 2, "description": "投资主题有但不突出"},
+            {"score": 0, "description": "缺乏投资主题提炼"}
+          ]
+        },
+        {
+          "id": "originality",
+          "name": "观点原创性",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "观点新颖独特，有独到见解，创新性强"},
+            {"score": 4, "description": "有一定创新性，对现有观点有补充或发展"},
+            {"score": 2, "description": "观点较为常规，缺乏新意"},
+            {"score": 0, "description": "观点陈旧或抄袭"}
+          ]
+        },
+        {
+          "id": "logical_rigor",
+          "name": "逻辑严谨性",
+          "max_score": 7,
+          "criteria": [
+            {"score": 7, "description": "逻辑严密，论证层层递进，论据充分，无逻辑漏洞"},
+            {"score": 5, "description": "逻辑较严谨，论证较充分，无明显逻辑错误"},
+            {"score": 3, "description": "逻辑基本通顺，但论证不够充分"},
+            {"score": 0, "description": "逻辑混乱，论证不清"}
+          ]
+        },
+        {
+          "id": "data_support",
+          "name": "数据支撑",
+          "max_score": 7,
+          "criteria": [
+            {"score": 7, "description": "数据充分、准确，与观点高度契合，图表丰富且质量高"},
+            {"score": 5, "description": "数据较充分，基本能支撑观点"},
+            {"score": 3, "description": "有数据但不够充分或准确性存疑"},
+            {"score": 0, "description": "缺乏数据支撑"}
+          ]
+        },
+        {
+          "id": "timeliness",
+          "name": "时效性",
+          "max_score": 5,
+          "criteria": [
+            {"score": 5, "description": "内容时效性强，使用最新数据和信息"},
+            {"score": 3, "description": "内容时效性较好，数据较新"},
+            {"score": 1, "description": "内容时效性一般，数据较陈旧"},
+            {"score": 0, "description": "内容严重过时"}
+          ]
+        },
+        {
+          "id": "practicality",
+          "name": "实用性",
+          "max_score": 4,
+          "criteria": [
+            {"score": 4, "description": "实用性强，对投资决策有重要参考价值，包含明确标的推荐"},
+            {"score": 2, "description": "实用性较好，有一定参考价值"},
+            {"score": 1, "description": "实用性一般，参考价值有限"},
+            {"score": 0, "description": "缺乏实用性"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression_standardization",
+      "name": "表达规范性",
+      "max_score": 20,
+      "items": [
+        {
+          "id": "writing",
+          "name": "文字表达",
+          "max_score": 5,
+          "criteria": [
+            {"score": 5, "description": "文字流畅，用词准确，表达清晰，无语病"},
+            {"score": 3, "description": "文字较流畅，表达较清晰，语病较少"},
+            {"score": 1, "description": "文字基本通顺，表达基本清晰，但有语病"},
+            {"score": 0, "description": "文字晦涩，表达不清，语病较多"}
+          ]
+        },
+        {
+          "id": "chart_quality",
+          "name": "图表质量",
+          "max_score": 5,
+          "criteria": [
+            {"score": 5, "description": "图表清晰、美观，标注完整，与内容高度相关"},
+            {"score": 3, "description": "图表较清晰，标注较完整"},
+            {"score": 1, "description": "有图表但质量一般"},
+            {"score": 0, "description": "无图表或图表质量极差"}
+          ]
+        },
+        {
+          "id": "format_standard",
+          "name": "格式规范",
+          "max_score": 5,
+          "criteria": [
+            {"score": 5, "description": "格式统一规范，符合专业标准，引用标注清晰"},
+            {"score": 3, "description": "格式较规范"},
+            {"score": 1, "description": "格式基本规范但不够统一"},
+            {"score": 0, "description": "格式混乱"}
+          ]
+        },
+        {
+          "id": "length_control",
+          "name": "篇幅控制",
+          "max_score": 5,
+          "criteria": [
+            {"score": 5, "description": "篇幅适中，详略得当，重点突出"},
+            {"score": 3, "description": "篇幅基本合适"},
+            {"score": 1, "description": "篇幅过长或过短"},
+            {"score": 0, "description": "篇幅严重失衡"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data_argumentation",
+      "name": "数据与论证",
+      "max_score": 25,
+      "items": [
+        {
+          "id": "data_source",
+          "name": "数据来源",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "数据来源权威（如国家统计局、知名研究机构等），标注清晰"},
+            {"score": 4, "description": "数据来源较可靠，标注较清晰"},
+            {"score": 2, "description": "数据来源基本可查，标注不完整"},
+            {"score": 0, "description": "数据来源不明"}
+          ]
+        },
+        {
+          "id": "analysis_method",
+          "name": "分析方法",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "分析方法科学、合理、恰当，应用正确"},
+            {"score": 4, "description": "分析方法较科学、合理"},
+            {"score": 2, "description": "分析方法基本适用但不够严谨"},
+            {"score": 0, "description": "分析方法不当或缺失"}
+          ]
+        },
+        {
+          "id": "historical_prospects",
+          "name": "历史与展望",
+          "max_score": 6,
+          "criteria": [
+            {"score": 6, "description": "历史数据回溯与未来展望相结合，逻辑清晰"},
+            {"score": 4, "description": "历史与展望结合较好"},
+            {"score": 2, "description": "有历史回顾但缺乏展望，或结合不够紧密"},
+            {"score": 0, "description": "缺乏历史回顾与展望"}
+          ]
+        },
+        {
+          "id": "logical_chain",
+          "name": "逻辑链条",
+          "max_score": 7,
+          "criteria": [
+            {"score": 7, "description": "逻辑链条完整、清晰，因果关系明确，数据-分析-结论连贯"},
+            {"score": 5, "description": "逻辑链条较完整、清晰"},
+            {"score": 3, "description": "逻辑链条基本完整但不够清晰"},
+            {"score": 0, "description": "逻辑链条断裂或缺失"}
+          ]
+        }
+      ]
+    }
+  ],
+  "grades": [
+    {"name": "优秀", "min_score": 90, "max_score": 100},
+    {"name": "良好", "min_score": 80, "max_score": 89},
+    {"name": "合格", "min_score": 70, "max_score": 79},
+    {"name": "基本合格", "min_score": 60, "max_score": 69},
+    {"name": "不合格", "min_score": 0, "max_score": 59}
+  ],
+  "output_format": {
+    "total_score": "总分",
+    "grade": "等级",
+    "dimension_scores": "各维度得分",
+    "item_scores": "各评分项得分与评语",
+    "summary": "综合评语"
+  }
+}
